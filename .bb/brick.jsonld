@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "moleculenet-esol-solubility-csv",
+  "schema:description": "The ESOL (Estimated SOLubility) dataset is a standard benchmark dataset curated by John Delaney. It contains water solubility data for 1,128 common organic small molecules. The dataset is widely used for validating machine learning models for solubility prediction. It includes the compound SMILES, the measured log solubility (mol/L), and other properties such as Molecular Weight and Number of Rings. This dataset is part of the MoleculeNet benchmark suite.",
+  "schema:keywords": ["solubility", "chemistry", "esol", "delaney", "moleculenet", "physical-chemistry", "benchmark"],
+  "dcterms:license": "http://creativecommons.org/licenses/by/4.0/",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "Compound ID",
+          "titles": "Compound ID",
+          "dc:description": "Identifier for the compound",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "ESOL predicted log solubility in mols per litre",
+          "titles": "ESOL Predicted Log Solubility",
+          "dc:description": "Log solubility (mol/L) predicted by the ESOL method",
+          "datatype": "number",
+          "unit": "log(mol/L)"
+        },
+        {
+          "name": "Minimum Degree",
+          "titles": "Minimum Degree",
+          "dc:description": "Minimum degree of the molecule",
+          "datatype": "integer"
+        },
+        {
+          "name": "Molecular Weight",
+          "titles": "Molecular Weight",
+          "dc:description": "Molecular weight of the compound",
+          "datatype": "number",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000216",
+          "unit": "g/mol"
+        },
+        {
+          "name": "Number of H-Bond Donors",
+          "titles": "Number of H-Bond Donors",
+          "dc:description": "Number of hydrogen bond donors",
+          "datatype": "integer"
+        },
+        {
+          "name": "Number of Rings",
+          "titles": "Number of Rings",
+          "dc:description": "Number of rings in the molecule",
+          "datatype": "integer"
+        },
+        {
+          "name": "Number of Rotatable Bonds",
+          "titles": "Number of Rotatable Bonds",
+          "dc:description": "Number of rotatable bonds in the molecule",
+          "datatype": "integer"
+        },
+        {
+          "name": "Polar Surface Area",
+          "titles": "Polar Surface Area",
+          "dc:description": "Polar surface area of the molecule",
+          "datatype": "number"
+        },
+        {
+          "name": "measured log solubility in mols per litre",
+          "titles": "Measured Log Solubility",
+          "dc:description": "Experimentally measured log solubility (mol/L)",
+          "datatype": "number",
+          "unit": "log(mol/L)"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "Simplified Molecular Input Line Entry System (SMILES) representation of the compound",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018",
+          "required": true
+        }
+      ],
+      "primaryKey": "Compound ID"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

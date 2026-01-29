@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 777a721ba4b6c13ac4a9daf4d5791976
+      size: 663
+    outs:
+    - path: download/data.csv
+      hash: md5
+      md5: 0c90a51668d446b9e3ab77e67662bd1c
+      size: 96699
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/data.csv
+      hash: md5
+      md5: 0c90a51668d446b9e3ab77e67662bd1c
+      size: 96699
+    - path: stages/02_build.py
+      hash: md5
+      md5: cf0729e7e6ad3a9f409acd439b356a58
+      size: 861
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 9bd627f3e69e4c90de881f6aba37cbec
+      size: 59153
