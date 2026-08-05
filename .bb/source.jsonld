@@ -1,0 +1,48 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/moleculenet-esol-solubility-csv",
+  "dcterms:title": "MoleculeNet ESOL (Delaney) aqueous solubility dataset",
+  "dcterms:description": "A BioBricks brick built from the MoleculeNet ESOL dataset, downloaded as delaney-processed.csv from the DeepChem datasets S3 bucket and converted to parquet. ESOL (Estimated SOLubility), curated by John Delaney, contains measured aqueous solubility (log mol/L) for ~1,128 organic small molecules with SMILES and molecular descriptors. It is one of the physical-chemistry benchmark datasets curated and distributed by the DeepChem / MoleculeNet project; the underlying values come from Delaney (2004).",
+  "dcterms:license": "https://opensource.org/licenses/MIT",
+  "dcterms:creator": "DeepChem / MoleculeNet project; underlying data from J. S. Delaney (2004)",
+  "dcterms:publisher": "DeepChem",
+  "dcterms:bibliographicCitation": "Delaney, J. S. (2004). ESOL: estimating aqueous solubility directly from molecular structure. J. Chem. Inf. Comput. Sci. 44(3), 1000-1005.",
+  "dcterms:identifier": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv",
+  "biobricks:licenseName": "MIT License",
+  "biobricks:licenseClass": "open",
+  "biobricks:merckCommercialUse": "permitted",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"http://deepchem.io.s3-website-us-west-1.amazonaws.com/datasets/delaney-processed.csv\"",
+      "confidence": "high"
+    },
+    {
+      "source": "https://github.com/deepchem/moleculenet/blob/master/LICENSE",
+      "quote": "MIT License. Copyright (c) 2020 deepchem. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files ... to deal in the Software without restriction",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-provenance annotation agent (Claude, slice items[1062:1068]). The download stage pulls delaney-processed.csv (the ESOL/Delaney dataset) from DeepChem's S3 datasets bucket, the distribution channel of the official MoleculeNet collection. The authoritative deepchem/moleculenet GitHub repo carries an MIT LICENSE (Copyright 2020 deepchem), so the redistributed dataset is MIT => open / commercial permitted. ESOL incorporates no ChEMBL or SIDER data, so no share-alike/non-commercial component applies. NOTE: the repo brick.jsonld guessed CC BY 4.0 with no cited basis; I corrected the governing license to the MoleculeNet MIT distribution. HUMAN REVIEW: underlying numbers trace to Delaney 2004 (an ACS journal); MoleculeNet/DeepChem asserts MIT over the packaged CSV.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://github.com/deepchem/moleculenet",
+      "dcterms:title": "MoleculeNet ESOL (delaney-processed) dataset (DeepChem datasets distribution)",
+      "dcterms:license": "https://opensource.org/licenses/MIT",
+      "dcat:downloadURL": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/delaney-processed.csv",
+      "dcat:landingPage": "https://moleculenet.org/datasets-1",
+      "dcterms:publisher": "DeepChem"
+    }
+  ],
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks licensing-provenance annotation agent (Claude, slice items[1062:1068])",
+    "prov:endedAtTime": {
+      "@type": "xsd:dateTime",
+      "@value": "2026-08-05T00:00:00Z"
+    }
+  }
+}
